@@ -1,0 +1,2 @@
+# Design-and-Implementation-of-a-Process-Transformation-Engine-from-jBPM-to-BPMN
+Developed a jBPM ↔ BPMN process transformation engine, improving workflow interoperability. Built an interactive BPMN graphical editor for visual business process modeling. Integrated a functional chatbot to assist users in process creation and management. Applied software modeling best practices to improve system maintainability and scalability.
